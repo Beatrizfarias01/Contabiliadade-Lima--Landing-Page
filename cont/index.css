@@ -1,0 +1,629 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    background-color: #ffffff;
+    color: #333;
+}
+
+/* NAVBAR DELICADA */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 5%;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.logo img { height: 45px; }
+
+.logo span { color: #1a4731; } /* Verde floresta */
+
+nav a {
+    text-decoration: none;
+    color: #666;
+    margin: 0 15px;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+nav a:hover { color: #1a4731; }
+
+/* O DOURADO DO WHATSAPP (Sutil e Metálico) */
+.btn-whatsapp, .btn-whatsapp-grande {
+    background: linear-gradient(135deg, #d4af37 0%, #f7e2a7 50%, #b8860b 100%);
+    color: #1a4731;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 50px;
+    transition: 0.4s;
+    border: none;
+    box-shadow: 0 4px 15px rgba(184, 134, 11, 0.2);
+}
+
+.btn-whatsapp { padding: 10px 25px; font-size: 0.8rem; }
+.btn-whatsapp-grande { padding: 18px 45px; font-size: 1rem; margin-top: 20px; display: inline-block; }
+
+.btn-whatsapp:hover, .btn-whatsapp-grande:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(184, 134, 11, 0.4);
+}
+
+/* HERO SECTION */
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 10%;
+    min-height: 80vh;
+}
+
+.texto-principal { flex: 1; max-width: 520px; }
+
+.texto-principal h1 {
+    font-size: 3.5rem;
+    line-height: 1.1;
+    margin-bottom: 25px;
+    font-weight: 600;
+    color: #222;
+}
+
+.texto-principal h1 span { color: #1a4731; }
+
+.texto-principal p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #777;
+    margin-bottom: 35px;
+}
+
+.texto-principal strong { color: #1a4731; }
+
+/* A FOTO E O FUNDO DELICADO */
+.moldura-foto {
+    flex: 1;
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+.moldura-foto img {
+    width: 100%;
+    max-width: 450px;
+    border-radius: 40px; /* Bordas arredondadas como na imagem */
+    z-index: 2;
+    object-fit: cover;
+    margin-bottom: 80px;
+}
+
+.fundo-curvo {
+    position: absolute;
+    width: 115%;
+    height: 95%;
+    background-color: #fcf8f0; /* O bege bem clarinho e elegante */
+    right: -15%;
+    top: 5%;
+    border-radius: 200px 0 0 200px; /* Curva suave que abraça a foto */
+    z-index: 1;
+}
+/* SEÇÃO SERVIÇOS */
+.servicos {
+    background-color: #ffffff;
+    text-align: center;
+    padding-bottom: 100px;
+    margin-bottom: 0;
+}
+
+.titulo-servicos {
+    font-size: 2.5rem;
+    color: #bfa36a; /* Dourado elegante para o título */
+    margin-bottom: 10px;
+    font-weight: 350;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+.grid-servicos{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 100px;
+    margin: 50px auto;
+    margin-top: 10px;
+}
+
+.card{
+    margin-top: 10px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: translateY(-5px);
+}
+
+.card h3{
+    font-size: 20px;
+    color: #0d3b2e;
+    margin-bottom: 10px;
+}
+
+.card p{
+    font-size: 18px;
+    line-height: 1.6;
+    color: #666;
+}
+
+/* Responsividade para telas menores */
+@media (max-width: 768px) {
+    .servicos { padding: 60px 5%; }
+    .titulo-servicos { font-size: 2rem; }
+}
+/* SEÇÃO SOBRE NÓS */
+/* SEÇÃO SOBRE NÓS */
+.sobre-nos {
+    padding: 100px 10%;
+    background-color: #ffffff;
+}
+
+/* Centralização do Título */
+.sobre-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.titulo-central {
+    font-size: 2.5rem;
+    color: #bfa36a; /* Dourado elegante para o título */
+    margin-bottom: 60px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* Container de Conteúdo */
+.sobre-container {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.sobre-texto {
+    flex: 1.2; /* Dá um pouco mais de espaço para o texto */
+}
+
+.sobre-texto h3 {
+    font-size: 1.8rem;
+    color: #444;
+    margin-bottom: 25px;
+    line-height: 1.3;
+}
+
+.sobre-texto p {
+    font-size: 1.05rem;
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+/* Barra lateral dourada */
+.destaque-border {
+    border-left: 4px solid #bfa36a;
+    padding-left: 20px;
+    margin-top: 30px;
+    font-style: italic;
+    color: #1a4731;
+}
+
+/* Mosaico de Imagens */
+.sobre-imagens {
+    flex: 1;
+    display: flex;
+    gap: 15px;
+}
+
+.img-grande img {
+    width: 300px; /* Largura fixa para manter a proporção */
+    height: 400px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.coluna-imgs {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.img-pequena {
+    width: 180px;
+    height: 192.5px; /* Ajustado para caber perfeitamente ao lado da grande */
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+/* Responsividade */
+@media (max-width: 1024px) {
+    .sobre-container {
+        flex-direction: column;
+        text-align: left;
+    }
+    .sobre-imagens {
+        width: 100%;
+        justify-content: center;
+    }
+}
+/* SEÇÃO DIFERENCIAIS */
+.diferenciais {
+    background-color: #bfa36a; /* O dourado de fundo do layout */
+    padding: 80px 10%;
+    display: flex;
+    justify-content: center;
+}
+
+.diferenciais-container {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    max-width: 1100px;
+}
+
+/* Card Branco Esquerdo */
+.card-info {
+    background: #fff;
+    padding: 50px;
+    border-radius: 30px;
+    flex: 1;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.card-info h2 {
+    font-size: 1.8rem;
+    color: #1a4731; /* Verde escuro */
+    margin-bottom: 35px;
+    line-height: 1.3;
+}
+
+.txt-ouro {
+    color: #bfa36a;
+}
+
+.item-diferencial {
+    margin-bottom: 25px;
+}
+
+.item-diferencial h4 {
+    color: #bfa36a;
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+    border-left: 3px solid #bfa36a;
+    padding-left: 15px;
+}
+
+.item-diferencial p {
+    color: #666;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    padding-left: 18px;
+}
+
+/* Foto Direita */
+.foto-diferencial {
+    flex: 0.8;
+}
+
+.foto-diferencial img {
+    width: 100%;
+    border-radius: 30px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+    display: block;
+}
+
+/* Responsividade */
+@media (max-width: 992px) {
+    .diferenciais-container {
+        flex-direction: column;
+    }
+    .card-info {
+        padding: 30px;
+    }
+}
+/* SEÇÃO NICHOS */
+.nichos {
+    padding: 100px 10%;
+    background-color: #ffffff;
+}
+
+.nichos-container {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Imagem com bordas arredondadas suaves */
+.nichos-imagem {
+    flex: 1;
+}
+
+.nichos-imagem img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 30px; /* Mantendo o padrão delicado */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+/* Conteúdo de Texto */
+.nichos-conteudo {
+    flex: 1;
+}
+
+.titulo-nichos {
+    font-size: 2.2rem;
+    color: #bfa36a; /* Dourado elegante do layout */
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+.lista-nichos {
+    list-style: none; /* Remove as bolinhas padrão */
+}
+
+.lista-nichos li {
+    font-size: 1.1rem;
+    color: #555;
+    margin-bottom: 18px;
+    padding-left: 25px;
+    position: relative;
+    line-height: 1.4;
+}
+
+/* Detalhe do marcador personalizado em verde */
+.lista-nichos li::before {
+    content: "•";
+    color: #1a4731; /* Verde característico */
+    font-weight: bold;
+    display: inline-block; 
+    width: 1em;
+    margin-left: -1em;
+    position: absolute;
+    left: 5px;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .nichos-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    .lista-nichos li {
+        padding-left: 0;
+        text-align: left;
+    }
+}
+/* SEÇÃO CHAMADA FINAL (CTA) */
+.chamada-final {
+    padding: 100px 10%;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+}
+
+.cta-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    width: 100%;
+    gap: 60px;
+}
+
+/* Lado do Texto */
+.cta-conteudo {
+    flex: 1;
+    max-width: 600px;
+}
+
+.cta-conteudo h2 {
+    font-size: 3rem;
+    color: #bfa36a; /* Dourado elegante do layout */
+    margin-bottom: 25px;
+    line-height: 1.1;
+    font-weight: 600;
+}
+
+.cta-conteudo p {
+    font-size: 1.1rem;
+    color: #666;
+    margin-bottom: 40px;
+    line-height: 1.7;
+}
+
+/* O DOURADO EXATO (Efeito Metálico com Reflexo) que usamos antes */
+.btn-whatsapp-style-cta {
+    text-decoration: none;
+    color: #000; /* Texto preto para destacar no dourado */
+    font-weight: 700;
+    border-radius: 50px;
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+    padding: 18px 45px;
+    font-size: 1.1rem;
+    
+    /* Gradiente que imita o brilho do ouro da imagem */
+    background: linear-gradient(180deg, 
+        #d4af37 0%, 
+        #f9e4a8 45%, /* Ponto de luz no meio */
+        #d4af37 55%, 
+        #b8860b 100%
+    );
+    
+    box-shadow: 0 4px 15px rgba(184, 134, 11, 0.4);
+    transition: 0.3s ease;
+}
+
+.btn-whatsapp-style-cta:hover {
+    transform: scale(1.05);
+    filter: brightness(1.1);
+}
+
+/* ÁREA DA FOTO E O FUNDO DELICADO */
+.cta-imagem-wrapper {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 0.8;
+}
+
+.mulher-img-final {
+    width: 100%;
+    max-width: 450px;
+    border-radius: 30px;
+    position: relative;
+    z-index: 2;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+}
+
+/* Aquele card flutuante dourado/bege atrás da foto */
+.bg-shape-dourado-final {
+    position: absolute;
+    width: 110%;
+    height: 100%;
+    background-color: #fcf8f0; /* Bege sutil */
+    right: -10%;
+    top: 5%;
+    border-radius: 50px;
+    z-index: 1;
+}
+
+/* Responsividade */
+@media (max-width: 992px) {
+    .cta-container {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+    .cta-conteudo h2 {
+        font-size: 2.5rem;
+    }
+}
+/* RODAPÉ ELEGANTE */
+.footer {
+    background-color: #fcf8f0; /* Bege sutil para separar das seções brancas */
+    padding: 80px 10% 30px;
+    color: #444;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    margin-bottom: 50px;
+}
+
+/* Coluna da Marca */
+.footer-brand {
+    flex: 1.5;
+}
+
+.logo-footer {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.logo-footer img {
+    height: 40px;
+}
+
+.logo-footer span {
+    color: #1a4731; /* Verde institucional */
+}
+
+.slogan-footer {
+    font-size: 0.95rem;
+    color: #777;
+    max-width: 250px;
+    line-height: 1.6;
+}
+
+/* Colunas de Links e Contato */
+.footer h4 {
+    color: #bfa36a; /* Dourado nos títulos do rodapé */
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.footer-links ul {
+    list-style: none;
+}
+
+.footer-links ul li {
+    margin-bottom: 12px;
+}
+
+.footer-links ul li a {
+    text-decoration: none;
+    color: #666;
+    transition: 0.3s;
+    font-size: 0.95rem;
+}
+
+.footer-links ul li a:hover {
+    color: #1a4731;
+    padding-left: 5px;
+}
+
+.footer-contato p {
+    font-size: 0.95rem;
+    color: #666;
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+/* Copyright */
+.footer-bottom {
+    border-top: 1px solid #e5e5e5;
+    padding-top: 30px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    font-size: 0.85rem;
+    color: #999;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    .logo-footer {
+        justify-content: center;
+    }
+    .slogan-footer {
+        margin: 0 auto;
+    }
+}
